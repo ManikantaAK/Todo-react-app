@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ManikantaAK/Todo-react-app.git/static/css/main.b6bca502.css",
+    "main.js": "/ManikantaAK/Todo-react-app.git/static/js/main.21ec43df.js",
+    "static/js/453.15526390.chunk.js": "/ManikantaAK/Todo-react-app.git/static/js/453.15526390.chunk.js",
+    "index.html": "/ManikantaAK/Todo-react-app.git/index.html",
+    "main.b6bca502.css.map": "/ManikantaAK/Todo-react-app.git/static/css/main.b6bca502.css.map",
+    "main.21ec43df.js.map": "/ManikantaAK/Todo-react-app.git/static/js/main.21ec43df.js.map",
+    "453.15526390.chunk.js.map": "/ManikantaAK/Todo-react-app.git/static/js/453.15526390.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b6bca502.css",
+    "static/js/main.21ec43df.js"
+  ]
+}
